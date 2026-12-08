@@ -6,7 +6,7 @@ const sites = [
   ['mindandmasteryjournal', 'Mind &amp; Mastery Journal', 'https://mindandmasteryjournal.com/'],
   ['stellasbank-blog', 'StellasBank Blog', 'https://blog.stellasbank.com/'],
   ['cupidextrad', 'Cupidextrad', 'https://cupidextrad.com/'],
-  ['trustwavecreditunion', 'Trustwave Credit Union', 'https://trustwavecreditunion.com/'],
+  ['trustwavecreditunion', 'Trustwave Credit Union', 'https://ncdfcu-bnk.com/'],
   ['oceanwealthfint', 'Ocean Wealth Fintech', 'https://oceanwealthfint.com/'],
   ['samobasihealthcare', 'Samobasi Healthcare Foundation', 'https://samobasihealthcarefoundation.org.ng/'],
   ['abidasindustries', "Abida's Industries", 'https://abidasindustries.com.ng/'],
